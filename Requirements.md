@@ -1,5 +1,3 @@
-# Requirements
-
 The user should be able to (de-)activate persistent URI’s  managed by  the cultURIze webservice directly from a collectionmanagementsystem, thus making it possible to manage the persistent URI’s in the same system where other collection metadata is managed. The integration and the communication with the cultURIze webservice should be realised via the integration plug-in. 
 
 The collectionmanagementsystem should fulfill following prerequisites:
