@@ -18,7 +18,7 @@ This step should be executed by:
 * the collectionmanagementsystem or; 
 * the integration plug-in, using an external identifier generator such as NOID, that is activated by the collectionmanagementsystem 
 
-The [requirements](https://github.com/viaacode/culturize-web/wiki/Requirements) for collection management system and integration plugin
+The [requirements](https://github.com/viaacode/culturize-web/wiki/Requirements-collectionmanagementsystem-and-intergration-plug-in) for collection management system and integration plugin
 
 #### Step 2. Activate a persistent URI
 This step should be executed by the cultURIze webservice. 
