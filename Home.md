@@ -9,7 +9,7 @@ The workflow consists of three systems communicating with each other:
 * cultURIze webservice, which activates persistent URI’s and resolves them to a corresponding webresource
 
 ## Who needs cultURIze-Web
-Registrars, curators and managers of small or medium cultural heritage collections. These heritage institutions need to have a more advanced digital infrastructure to set up this workflow (collectionmanagementsystem, integration plug-in, webserver) Others can set up the [manual cultURIze workflow](https://github.com/PACKED-vzw/CultURIze) for persisten URI's.
+Registrars, curators and managers of small or medium cultural heritage collections. These heritage institutions need to have a more advanced digital infrastructure to set up this workflow (collectionmanagementsystem, integration plug-in, webserver) Others can set up the [manual cultURIze workflow](https://github.com/PACKED-vzw/CultURIze) for persistent URI's.
 
 ## How does it work
 The workflow consists of two steps: 
