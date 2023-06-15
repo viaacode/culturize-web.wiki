@@ -1,2 +1,10 @@
-# Use Cases
-Documentation of the various use cases of Culturize-Web at different institutions.
+The goal of this page is to document the various uses of Culturize-Web at different organisations. 
+
+# VAI
+
+# MOMU
+
+# ADVN
+
+# M Leuven
+
