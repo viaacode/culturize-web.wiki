@@ -1,10 +1,9 @@
 The goal of this page is to document the various uses of Culturize-Web at different organisations. 
 
-# VAI
+# ADVN
 
 # MOMU
 
-# ADVN
-
 # M Leuven
 
+# VAI
