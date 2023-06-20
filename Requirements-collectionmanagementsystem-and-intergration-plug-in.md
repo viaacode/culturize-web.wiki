@@ -2,7 +2,7 @@ The user should be able to (de-)activate persistent URI’s  managed by  the cul
 
 The collectionmanagementsystem should fulfill following prerequisites:
 
-The **collectionmanagementsystem** MUST:
+The **collectionmanagementsystem** SHOULD:
 * have specific fields where the persistent URI, the resource URL and the status of the resolving (active, not-active) could be stored
 * it is also advised to store additional information about the history and the use of a specific persistent URI 
 * have a function to start a workflow for creation of a new persistent URI (via own automated workflows or via the additional integration plugin and/or an NOID generator). the CBS must enable the user to choose between different formats of persistent URI’s defined earlier. 
